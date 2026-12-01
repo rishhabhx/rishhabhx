@@ -1,4 +1,2 @@
-### Hi, I'm Rishabh
-
-software dev @ asklexy
-building userspace
+Hi, I'm Rishabh
+software dev @ asklexy & building userspace
